@@ -153,3 +153,216 @@ button:hover {
     transform: translateY(-5px);
     transition: 0.3s;
 }
+
+/* Services Section */
+.services {
+    padding: 80px 30px;
+    text-align: center;
+    background-color: #0a1220;
+}
+
+/* Services Heading */
+.services h2 {
+    font-size: 36px;
+    color: #34d399;
+    margin-bottom: 20px;
+}
+
+/* Services Introduction */
+.services-intro {
+    color: #cbd5e1;
+    margin-bottom: 40px;
+}
+
+/* Service Container */
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Service Cards */
+.service-card {
+    background-color: #142034;
+    border: 1px solid #263b55;
+    border-radius: 10px;
+    padding: 30px;
+    width: 280px;
+    transition: 0.3s;
+}
+
+/* Card Heading */
+.service-card h3 {
+    color: #34d399;
+    margin-bottom: 15px;
+}
+
+/* Card Paragraph */
+.service-card p {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+/* Hover Effect */
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: #34d399;
+}
+
+/* Statistics Section */
+.stats {
+    padding: 80px 30px;
+    text-align: center;
+    background-color: #101c30;
+}
+
+.stats h2 {
+    color: #34d399;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.stats > p {
+    color: #cbd5e1;
+    margin-bottom: 40px;
+}
+
+.stats-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.stat-card {
+    background-color: #142034;
+    border: 1px solid #263b55;
+    border-radius: 10px;
+    padding: 30px;
+    width: 220px;
+}
+
+.stat-card h3 {
+    color: #34d399;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.stat-card p {
+    color: white;
+}
+
+/* Contact Section */
+.contact {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #0a1220;
+}
+
+.contact h2 {
+    color: #34d399;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+
+/* Contact Form */
+.contact form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Input Fields */
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 15px;
+    background-color: #142034;
+    color: white;
+    border: 1px solid #263b55;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+/* Submit Button */
+.contact button {
+    background-color: #34d399;
+    color: #0a1220;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.contact button:hover {
+    background-color: #60a5fa;
+}
+
+/* Footer Section */
+.footer {
+    background-color: #142034;
+    padding: 50px 30px 20px;
+    color: white;
+}
+
+/* Footer Container */
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Footer About */
+.footer-about h2 {
+    color: #34d399;
+    margin-bottom: 15px;
+}
+
+.footer-about p {
+    color: #cbd5e1;
+    max-width: 300px;
+    line-height: 1.6;
+}
+
+/* Footer Links */
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links h3 {
+    color: #34d399;
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #34d399;
+}
+
+/* Copyright */
+.copyright {
+    text-align: center;
+    border-top: 1px solid #263b55;
+    margin-top: 35px;
+    padding-top: 20px;
+    color: #cbd5e1;
+}
+
