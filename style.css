@@ -460,3 +460,80 @@ button:hover {
 .dashboard-card p {
     color: white;
 }
+.events {
+    margin-top: 50px;
+    overflow-x: auto;
+}
+
+.events h2 {
+    color: #34d399;
+    margin-bottom: 25px;
+}
+
+.events table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #142034;
+}
+
+.events th,
+.events td {
+    padding: 15px;
+    border: 1px solid #263b55;
+    color: white;
+    text-align: left;
+}
+
+.events th {
+    color: #34d399;
+}
+
+.critical {
+    color: #f87171 !important;
+}
+
+.medium {
+    color: #fbbf24 !important;
+}
+
+.low {
+    color: #34d399 !important;
+}
+/* Dashboard Refresh Button */
+
+.dashboard button {
+    background-color: #34d399;
+    color: #0a1220;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.dashboard button:hover {
+    background-color: #60a5fa;
+}
+/* Severity Filter */
+
+#severityFilter {
+    padding: 12px;
+    width: 200px;
+    margin: 15px 0 25px;
+    background-color: #142034;
+    color: white;
+    border: 1px solid #34d399;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#eventSearch {
+    padding: 12px;
+    width: 300px;
+    background-color: #142034;
+    color: white;
+    border: 1px solid #34d399;
+    border-radius: 6px;
+}
