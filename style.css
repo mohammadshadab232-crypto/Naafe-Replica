@@ -417,3 +417,46 @@ button:hover {
     }
 
 }
+/* SIEM Dashboard */
+
+.dashboard {
+    padding: 80px 30px;
+    text-align: center;
+    background-color: #0a1220;
+}
+
+.dashboard h2 {
+    color: #34d399;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.dashboard > p {
+    color: #cbd5e1;
+    margin-bottom: 40px;
+}
+
+.dashboard-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.dashboard-card {
+    background-color: #142034;
+    border: 1px solid #263b55;
+    border-radius: 10px;
+    padding: 30px;
+    width: 220px;
+}
+
+.dashboard-card h3 {
+    color: #34d399;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.dashboard-card p {
+    color: white;
+}
